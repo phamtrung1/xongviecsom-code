@@ -8,6 +8,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 |---|---|
 | [Tự động hóa công việc văn phòng: chọn việc nào để viết script trước?](https://youtu.be/GqcN45oyu88) | [bien-cong-viec-lap-lai-hang/](bien-cong-viec-lap-lai-hang/) |
 | [Bỏ dấu tiếng Việt trong Excel bằng Python và tạo mã khách hàng không trùng](https://youtu.be/xs2dPo1rPEc) | [bo-dau-tieng-viet-va-tao/](bo-dau-tieng-viet-va-tao/) |
+| [Chạy Python theo lịch mỗi sáng: Windows Task Scheduler và Mac](https://youtu.be/jOQT6ZLpL34) | [chay-script-tu-dong-theo-lich/](chay-script-tu-dong-theo-lich/) |
 | [Chuẩn hóa dữ liệu khách hàng bằng Python: họ tên, số điện thoại, địa chỉ](https://youtu.be/Wpkt9wHEUIk) | [chuan-hoa-ho-ten-so-dien/](chuan-hoa-ho-ten-so-dien/) |
 | [Xử lý ô trống Excel: đánh dấu và lọc dữ liệu thiếu bằng Python](https://youtu.be/R3SWmibQjbY) | [danh-dau-va-loc-du-lieu/](danh-dau-va-loc-du-lieu/) |
 | [Đọc số tiền thành chữ tiếng Việt bằng Python, in hàng loạt phiếu chi PDF](https://youtu.be/XRBM9d49B9Q) | [doc-so-tien-thanh-chu/](doc-so-tien-thanh-chu/) |
