@@ -1,0 +1,42 @@
+# Xong Việc Sớm: mã nguồn cho từng video
+
+Mỗi thư mục là code **đã chạy thật** trong một video của kênh YouTube [Xong Việc Sớm](https://www.youtube.com/channel/UCFgtmHtayaHq8e0xlioCs0g): Python cho dân văn phòng, Excel, CSV, tự động hóa việc lặp lại.
+
+🔔 Đăng ký kênh để nhận video mới mỗi tối 20:00.
+
+| Video | Mã nguồn |
+|---|---|
+| [Tự động hóa công việc văn phòng: chọn việc nào để viết script trước?](https://youtu.be/GqcN45oyu88) | [bien-cong-viec-lap-lai-hang/](bien-cong-viec-lap-lai-hang/) |
+| [Bỏ dấu tiếng Việt trong Excel bằng Python và tạo mã khách hàng không trùng](https://youtu.be/xs2dPo1rPEc) | [bo-dau-tieng-viet-va-tao/](bo-dau-tieng-viet-va-tao/) |
+| [Chuẩn hóa dữ liệu khách hàng bằng Python: họ tên, số điện thoại, địa chỉ](https://youtu.be/Wpkt9wHEUIk) | [chuan-hoa-ho-ten-so-dien/](chuan-hoa-ho-ten-so-dien/) |
+| [Xử lý ô trống Excel: đánh dấu và lọc dữ liệu thiếu bằng Python](https://youtu.be/R3SWmibQjbY) | [danh-dau-va-loc-du-lieu/](danh-dau-va-loc-du-lieu/) |
+| [Đọc số tiền thành chữ tiếng Việt bằng Python, in hàng loạt phiếu chi PDF](https://youtu.be/XRBM9d49B9Q) | [doc-so-tien-thanh-chu/](doc-so-tien-thanh-chu/) |
+| [Đọc file Excel bằng Python với pandas: 10 thao tác đọc, ghi dùng hằng ngày](https://youtu.be/9tB0nA1rH7Y) | [doc-va-ghi-file-excel-voi/](doc-va-ghi-file-excel-voi/) |
+| [Đối chiếu sao kê ngân hàng với sổ chi tiết bằng Python, tự tìm giao dịch lệch](https://youtu.be/XXmMyqZjv0c) | [doi-chieu-sao-ke-ngan-hang/](doi-chieu-sao-ke-ngan-hang/) |
+| [Đối soát COD bằng Python: so tiền thu hộ của đơn vị vận chuyển với đơn hàng](https://youtu.be/cxQgswejIoE) | [doi-soat-cod-so-tien-thu/](doi-soat-cod-so-tien-thu/) |
+| [Đổi tên file hàng loạt theo danh sách Excel bằng Python, có hoàn tác](https://youtu.be/QkP5fJa3B8Y) | [doi-ten-hang-tram-file-theo/](doi-ten-hang-tram-file-theo/) |
+| [Dự báo doanh thu tháng tới bằng trung bình trượt: cách làm và giới hạn thật](https://youtu.be/tMIPevPUU8o) | [du-bao-doanh-thu-thang-toi/](du-bao-doanh-thu-thang-toi/) |
+| [VLOOKUP bằng Python: ghép 2 bảng Excel với pandas merge, không lỗi #N/A âm thầm](https://youtu.be/u_1nX08GU84) | [ghep-du-lieu-2-bang-nhu/](ghep-du-lieu-2-bang-nhu/) |
+| [Gộp nhiều file Excel của các chi nhánh thành 1 báo cáo bằng Python (pandas)](https://youtu.be/PJJ-bxri_oA) | [gop-file-excel-bao-cao/](gop-file-excel-bao-cao/) |
+| [Gộp nhiều sheet Excel trong 1 file thành 1 bảng dữ liệu chuẩn bằng Python](https://youtu.be/Rg-Gyzmvnek) | [gop-nhieu-sheet-trong-1-file/](gop-nhieu-sheet-trong-1-file/) |
+| [Làm tròn số tiền Excel: chia tổng cho nhiều dòng, khớp từng đồng bằng Python](https://youtu.be/Tm-1PMgJKkY) | [lam-tron-tien-va-xu-ly/](lam-tron-tien-va-xu-ly/) |
+| [Xử lý ngày tháng Python: thứ trong tuần, ngày làm việc, ngày lễ và hạn chót](https://youtu.be/vgO1J7dEVzs) | [lam-viec-voi-ngay-gio-trong/](lam-viec-voi-ngay-gio-trong/) |
+| [Pandas cho người dùng Excel: lọc, sắp xếp, nhóm dữ liệu như Filter và SUMIFS](https://youtu.be/ughOhZbaLhI) | [loc-sap-xep-nhom-du-lieu/](loc-sap-xep-nhom-du-lieu/) |
+| [Lọc hợp đồng sắp hết hạn bằng Python: nhắc hạn và xuất báo cáo Excel cho nhân sự](https://youtu.be/F6fwJ6Fn6h4) | [nhac-han-hop-dong-lao-dong/](nhac-han-hop-dong-lao-dong/) |
+| [Phân tích ABC hàng hóa bằng Python: tìm sản phẩm bán chạy, bán chậm, tồn kho](https://youtu.be/y3pT3R4vkbE) | [phan-tich-san-pham-ban-chay/](phan-tich-san-pham-ban-chay/) |
+| [Ngân sách kế hoạch thực hiện: so sánh theo phòng ban, tô màu vượt chi bằng Python](https://youtu.be/-T0v8dkl-yo) | [so-sanh-ke-hoach-va-thuc/](so-sanh-ke-hoach-va-thuc/) |
+| [Tách file Excel theo điều kiện thành nhiều file bằng Python (pandas)](https://youtu.be/eXWzoxKRhvc) | [tach-1-file-excel-thanh-nhieu/](tach-1-file-excel-thanh-nhieu/) |
+| [Pivot table Python: tạo bảng tổng hợp bằng pandas, có cộng, đếm, phần trăm](https://youtu.be/HObqz3oXy9k) | [tao-bang-tong-hop-kieu-pivot/](tao-bang-tong-hop-kieu-pivot/) |
+| [Báo cáo doanh thu theo tháng: theo dõi theo ngày, tuần và so cùng kỳ bằng Python](https://youtu.be/2XZeihsvwGc) | [theo-doi-doanh-thu-theo-ngay/](theo-doi-doanh-thu-theo-ngay/) |
+| [Quản lý ngày phép Excel bằng Python: tự tính phép năm còn lại cho từng nhân viên](https://youtu.be/ekccw94pmaY) | [theo-doi-ngay-phep-nam-con/](theo-doi-ngay-phep-nam-con/) |
+| [Tính công máy chấm công bằng Python: đi muộn, quên chấm, tăng ca ra Excel](https://youtu.be/Mw7RQES5HW8) | [tinh-cong-tu-may-cham-cong/](tinh-cong-tu-may-cham-cong/) |
+| [Tính hoa hồng bậc thang cho cộng tác viên bằng Python, xuất ra Excel](https://youtu.be/nYI2ZIXCI1U) | [tinh-hoa-hong-cho-cong-tac/](tinh-hoa-hong-cho-cong-tac/) |
+| [Tính tuổi nợ công nợ phải thu bằng Python: nhóm 0–30, 31–60, trên 90 ngày ra Excel](https://youtu.be/7KRMjfmv7dE) | [tinh-tuoi-no-cong-no-phai/](tinh-tuoi-no-cong-no-phai/) |
+| [Định dạng Excel bằng Python: tô màu có điều kiện, định dạng số, cố định dòng tiêu đề](https://youtu.be/PwiPTyf0s7s) | [to-mau-co-dieu-kien-dinh/](to-mau-co-dieu-kien-dinh/) |
+| [Lập bảng kê hóa đơn đầu vào từ nhiều file XML hóa đơn điện tử bằng Python](https://youtu.be/WNsrVYKCjYs) | [tong-hop-bang-ke-hoa-don/](tong-hop-bang-ke-hoa-don/) |
+| [Viết hàm Python dùng lại nhiều lần: gom code xử lý Excel thành công cụ riêng](https://youtu.be/yjdnIy3FZJs) | [viet-ham-dung-lai-nhieu-lan/](viet-ham-dung-lai-nhieu-lan/) |
+| [Xếp lịch ca làm việc xoay vòng công bằng cả tháng bằng Python, xuất Excel](https://youtu.be/I5mkLb6pnCE) | [xep-lich-truc-lich-ca-xoay/](xep-lich-truc-lich-ca-xoay/) |
+| [Xóa dữ liệu trùng Excel: khác hoa thường, khác dấu cách, gần giống (Python)](https://youtu.be/-aYWO1FIWMA) | [xoa-dong-trung-lap-trong-excel/](xoa-dong-trung-lap-trong-excel/) |
+| [Đọc lỗi Python cho người mới: hiểu Traceback, 10 lỗi hay gặp và try except](https://youtu.be/Hk1V8uyQHX8) | [xu-ly-loi-trong-script-doc/](xu-ly-loi-trong-script-doc/) |
+
+Giấy phép: MIT. Dữ liệu mẫu là dữ liệu giả lập.
