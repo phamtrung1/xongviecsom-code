@@ -27,6 +27,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Pandas cho người dùng Excel: lọc, sắp xếp, nhóm dữ liệu như Filter và SUMIFS](https://youtu.be/ughOhZbaLhI) | [loc-sap-xep-nhom-du-lieu/](loc-sap-xep-nhom-du-lieu/) |
 | [Lọc hợp đồng sắp hết hạn bằng Python: nhắc hạn và xuất báo cáo Excel cho nhân sự](https://youtu.be/F6fwJ6Fn6h4) | [nhac-han-hop-dong-lao-dong/](nhac-han-hop-dong-lao-dong/) |
 | [Phân tích ABC hàng hóa bằng Python: tìm sản phẩm bán chạy, bán chậm, tồn kho](https://youtu.be/y3pT3R4vkbE) | [phan-tich-san-pham-ban-chay/](phan-tich-san-pham-ban-chay/) |
+| [So sánh 2 file Excel bằng Python: tìm dòng thêm mới, bị xóa, bị sửa](https://youtu.be/E59s5dEXW6E) | [so-sanh-2-file-excel-tim/](so-sanh-2-file-excel-tim/) |
 | [Ngân sách kế hoạch thực hiện: so sánh theo phòng ban, tô màu vượt chi bằng Python](https://youtu.be/-T0v8dkl-yo) | [so-sanh-ke-hoach-va-thuc/](so-sanh-ke-hoach-va-thuc/) |
 | [Tách file Excel theo điều kiện thành nhiều file bằng Python (pandas)](https://youtu.be/eXWzoxKRhvc) | [tach-1-file-excel-thanh-nhieu/](tach-1-file-excel-thanh-nhieu/) |
 | [Tách họ và tên Excel bằng Python: kể cả tên đệm, tên 4 chữ và họ kép](https://youtu.be/MVPFCTwvRNU) | [tach-ho-ten-dem-ten-trong/](tach-ho-ten-dem-ten-trong/) |
