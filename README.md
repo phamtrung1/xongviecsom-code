@@ -10,6 +10,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Bỏ dấu tiếng Việt trong Excel bằng Python và tạo mã khách hàng không trùng](https://youtu.be/xs2dPo1rPEc) | [bo-dau-tieng-viet-va-tao/](bo-dau-tieng-viet-va-tao/) |
 | [Chạy Python theo lịch mỗi sáng: Windows Task Scheduler và Mac](https://youtu.be/jOQT6ZLpL34) | [chay-script-tu-dong-theo-lich/](chay-script-tu-dong-theo-lich/) |
 | [Chuẩn hóa dữ liệu khách hàng bằng Python: họ tên, số điện thoại, địa chỉ](https://youtu.be/Wpkt9wHEUIk) | [chuan-hoa-ho-ten-so-dien/](chuan-hoa-ho-ten-so-dien/) |
+| [Chuyển text sang số Excel bằng Python: số có dấu chấm, dấu phẩy, VNĐ](https://youtu.be/hKE-4HHOszk) | [chuyen-so-dang-text-sang-so/](chuyen-so-dang-text-sang-so/) |
 | [Xử lý ô trống Excel: đánh dấu và lọc dữ liệu thiếu bằng Python](https://youtu.be/R3SWmibQjbY) | [danh-dau-va-loc-du-lieu/](danh-dau-va-loc-du-lieu/) |
 | [Đọc số tiền thành chữ tiếng Việt bằng Python, in hàng loạt phiếu chi PDF](https://youtu.be/XRBM9d49B9Q) | [doc-so-tien-thanh-chu/](doc-so-tien-thanh-chu/) |
 | [Đọc file Excel bằng Python với pandas: 10 thao tác đọc, ghi dùng hằng ngày](https://youtu.be/9tB0nA1rH7Y) | [doc-va-ghi-file-excel-voi/](doc-va-ghi-file-excel-voi/) |
