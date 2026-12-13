@@ -33,6 +33,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Báo cáo doanh thu theo tháng: theo dõi theo ngày, tuần và so cùng kỳ bằng Python](https://youtu.be/2XZeihsvwGc) | [theo-doi-doanh-thu-theo-ngay/](theo-doi-doanh-thu-theo-ngay/) |
 | [Quản lý ngày phép Excel bằng Python: tự tính phép năm còn lại cho từng nhân viên](https://youtu.be/ekccw94pmaY) | [theo-doi-ngay-phep-nam-con/](theo-doi-ngay-phep-nam-con/) |
 | [Tính công máy chấm công bằng Python: đi muộn, quên chấm, tăng ca ra Excel](https://youtu.be/Mw7RQES5HW8) | [tinh-cong-tu-may-cham-cong/](tinh-cong-tu-may-cham-cong/) |
+| [Tính giá bán từ giá vốn bằng Python: đủ biên lợi nhuận sau phí sàn](https://youtu.be/omqK1a2JNs4) | [tinh-gia-ban-tu-gia-von/](tinh-gia-ban-tu-gia-von/) |
 | [Tính hoa hồng bậc thang cho cộng tác viên bằng Python, xuất ra Excel](https://youtu.be/nYI2ZIXCI1U) | [tinh-hoa-hong-cho-cong-tac/](tinh-hoa-hong-cho-cong-tac/) |
 | [Tính tuổi nợ công nợ phải thu bằng Python: nhóm 0–30, 31–60, trên 90 ngày ra Excel](https://youtu.be/7KRMjfmv7dE) | [tinh-tuoi-no-cong-no-phai/](tinh-tuoi-no-cong-no-phai/) |
 | [Định dạng Excel bằng Python: tô màu có điều kiện, định dạng số, cố định dòng tiêu đề](https://youtu.be/PwiPTyf0s7s) | [to-mau-co-dieu-kien-dinh/](to-mau-co-dieu-kien-dinh/) |
