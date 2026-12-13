@@ -22,6 +22,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Gộp nhiều sheet Excel trong 1 file thành 1 bảng dữ liệu chuẩn bằng Python](https://youtu.be/Rg-Gyzmvnek) | [gop-nhieu-sheet-trong-1-file/](gop-nhieu-sheet-trong-1-file/) |
 | [Làm tròn số tiền Excel: chia tổng cho nhiều dòng, khớp từng đồng bằng Python](https://youtu.be/Tm-1PMgJKkY) | [lam-tron-tien-va-xu-ly/](lam-tron-tien-va-xu-ly/) |
 | [Xử lý ngày tháng Python: thứ trong tuần, ngày làm việc, ngày lễ và hạn chót](https://youtu.be/vgO1J7dEVzs) | [lam-viec-voi-ngay-gio-trong/](lam-viec-voi-ngay-gio-trong/) |
+| [Lập sổ chi tiết công nợ từng khách hàng bằng Python từ danh sách giao dịch](https://youtu.be/ehSnANVM3AM) | [lap-so-chi-tiet-cong-no/](lap-so-chi-tiet-cong-no/) |
 | [Pandas cho người dùng Excel: lọc, sắp xếp, nhóm dữ liệu như Filter và SUMIFS](https://youtu.be/ughOhZbaLhI) | [loc-sap-xep-nhom-du-lieu/](loc-sap-xep-nhom-du-lieu/) |
 | [Lọc hợp đồng sắp hết hạn bằng Python: nhắc hạn và xuất báo cáo Excel cho nhân sự](https://youtu.be/F6fwJ6Fn6h4) | [nhac-han-hop-dong-lao-dong/](nhac-han-hop-dong-lao-dong/) |
 | [Phân tích ABC hàng hóa bằng Python: tìm sản phẩm bán chạy, bán chậm, tồn kho](https://youtu.be/y3pT3R4vkbE) | [phan-tich-san-pham-ban-chay/](phan-tich-san-pham-ban-chay/) |
