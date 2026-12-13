@@ -29,6 +29,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Phân tích ABC hàng hóa bằng Python: tìm sản phẩm bán chạy, bán chậm, tồn kho](https://youtu.be/y3pT3R4vkbE) | [phan-tich-san-pham-ban-chay/](phan-tich-san-pham-ban-chay/) |
 | [So sánh 2 file Excel bằng Python: tìm dòng thêm mới, bị xóa, bị sửa](https://youtu.be/E59s5dEXW6E) | [so-sanh-2-file-excel-tim/](so-sanh-2-file-excel-tim/) |
 | [Ngân sách kế hoạch thực hiện: so sánh theo phòng ban, tô màu vượt chi bằng Python](https://youtu.be/-T0v8dkl-yo) | [so-sanh-ke-hoach-va-thuc/](so-sanh-ke-hoach-va-thuc/) |
+| [Sửa định dạng ngày Excel bị lộn xộn: dd/mm, mm/dd, chữ và số lẫn lộn bằng Python](https://youtu.be/0nCi7LCZTp0) | [sua-ngay-thang-lon-xon-trong/](sua-ngay-thang-lon-xon-trong/) |
 | [Tách file Excel theo điều kiện thành nhiều file bằng Python (pandas)](https://youtu.be/eXWzoxKRhvc) | [tach-1-file-excel-thanh-nhieu/](tach-1-file-excel-thanh-nhieu/) |
 | [Tách họ và tên Excel bằng Python: kể cả tên đệm, tên 4 chữ và họ kép](https://youtu.be/MVPFCTwvRNU) | [tach-ho-ten-dem-ten-trong/](tach-ho-ten-dem-ten-trong/) |
 | [Pivot table Python: tạo bảng tổng hợp bằng pandas, có cộng, đếm, phần trăm](https://youtu.be/HObqz3oXy9k) | [tao-bang-tong-hop-kieu-pivot/](tao-bang-tong-hop-kieu-pivot/) |
