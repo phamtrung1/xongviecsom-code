@@ -1,0 +1,34 @@
+1. MỤC TIÊU
+Viết script Python tính doanh số thuần tháng 11/2026 theo chi nhánh
+từ file doanh_so_T11_2026.xlsx, ghi kết quả ra một file Excel mới.
+Môi trường: Python 3.12, chỉ dùng pandas và openpyxl.
+
+2. FILE ĐẦU VÀO (dán từ mo_ta_file.txt)
+- Dữ liệu ở sheet "T11_2026"; sheet đầu "Hướng dẫn" bỏ qua.
+- Dòng 1-3 là tên công ty, tiêu đề; tiêu đề cột ở dòng 4.
+- Cột: STT, Ngày, Mã đơn, Chi nhánh, Nhân viên, Mặt hàng,
+  Số lượng, Đơn giá, Thành tiền, Ghi chú.
+- Dòng cuối có chữ "Tổng cộng" ở cột STT: không phải đơn hàng.
+- Ngày: phần lớn là ô ngày, một số là chữ dạng dd/mm/yyyy.
+- Thành tiền: phần lớn là ô số, một số là chữ kiểu "1.250.000".
+
+3. QUY TẮC
+- Chỉ tính đơn có ngày trong tháng 11/2026.
+- Ghi chú "Trả hàng": số tiền ghi dương nhưng phải TRỪ đi.
+- Doanh số thuần = tổng bán - tổng trả hàng.
+
+4. DỮ LIỆU LẠ: KHÔNG ĐOÁN
+- Ngày hoặc Thành tiền trống, không đọc được: không tính, đưa vào
+  sheet "Cần xem lại" kèm số dòng Excel và lý do.
+- Thiếu cột cần dùng: dừng lại, báo tên cột thiếu.
+
+5. ĐẦU RA
+- File bao_cao_doanh_so_T11.xlsx, sheet "Theo chi nhánh": Chi nhánh,
+  Số đơn, Doanh số bán, Trả hàng, Doanh số thuần; sheet "Cần xem lại".
+- In ra: số dòng đã đọc, số dòng bỏ theo lý do, tổng doanh số thuần.
+
+6. VÍ DỤ ĐỂ TỰ KIỂM TRA
+- "1.250.000" -> 1250000 ; ô số 1250000 -> 1250000
+- "05/11/2026" -> ngày 5 tháng 11 (không phải 11 tháng 5)
+- "31/11/2026" -> không đọc được, đưa vào Cần xem lại
+- 2 x 350.000, ghi chú "Trả hàng" -> trừ 700.000

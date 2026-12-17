@@ -1,0 +1,2 @@
+Viết code Python đọc file doanh_so_T11_2026.xlsx
+và tính tổng doanh số theo chi nhánh.
