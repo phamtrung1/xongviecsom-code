@@ -23,6 +23,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [VLOOKUP bằng Python: ghép 2 bảng Excel với pandas merge, không lỗi #N/A âm thầm](https://youtu.be/u_1nX08GU84) | [ghep-du-lieu-2-bang-nhu/](ghep-du-lieu-2-bang-nhu/) |
 | [Gộp nhiều file Excel của các chi nhánh thành 1 báo cáo bằng Python (pandas)](https://youtu.be/PJJ-bxri_oA) | [gop-file-excel-bao-cao/](gop-file-excel-bao-cao/) |
 | [Gộp nhiều sheet Excel trong 1 file thành 1 bảng dữ liệu chuẩn bằng Python](https://youtu.be/Rg-Gyzmvnek) | [gop-nhieu-sheet-trong-1-file/](gop-nhieu-sheet-trong-1-file/) |
+| [Kiểm tra code AI viết: 5 lỗi hay gặp và cách tự phát hiện bằng Python](https://youtu.be/LE8uZ4yXp-w) | [kiem-tra-code-do-ai-viet/](kiem-tra-code-do-ai-viet/) |
 | [Làm tròn số tiền Excel: chia tổng cho nhiều dòng, khớp từng đồng bằng Python](https://youtu.be/Tm-1PMgJKkY) | [lam-tron-tien-va-xu-ly/](lam-tron-tien-va-xu-ly/) |
 | [Xử lý ngày tháng Python: thứ trong tuần, ngày làm việc, ngày lễ và hạn chót](https://youtu.be/vgO1J7dEVzs) | [lam-viec-voi-ngay-gio-trong/](lam-viec-voi-ngay-gio-trong/) |
 | [Lập sổ chi tiết công nợ từng khách hàng bằng Python từ danh sách giao dịch](https://youtu.be/ehSnANVM3AM) | [lap-so-chi-tiet-cong-no/](lap-so-chi-tiet-cong-no/) |
