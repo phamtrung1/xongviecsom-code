@@ -9,6 +9,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Báo cáo KPI Excel bằng Python: % hoàn thành chỉ tiêu và xếp hạng nhân viên](https://youtu.be/oWA7vpM05dA) | [bao-cao-kpi-nhan-vien-ban/](bao-cao-kpi-nhan-vien-ban/) |
 | [Bảo mật dữ liệu khi dùng AI: dữ liệu nào không nên dán vào chatbot, che bằng Python](https://youtu.be/ZziSPo-IoRk) | [bao-mat-du-lieu-khi-dung/](bao-mat-du-lieu-khi-dung/) |
 | [Tự động hóa công việc văn phòng: chọn việc nào để viết script trước?](https://youtu.be/GqcN45oyu88) | [bien-cong-viec-lap-lai-hang/](bien-cong-viec-lap-lai-hang/) |
+| [Vẽ biểu đồ doanh thu trong Excel bằng Python: chọn đúng loại cho từng câu hỏi](https://youtu.be/aXYo0selu8c) | [bieu-do-doanh-thu-dep-ro/](bieu-do-doanh-thu-dep-ro/) |
 | [Bỏ dấu tiếng Việt trong Excel bằng Python và tạo mã khách hàng không trùng](https://youtu.be/xs2dPo1rPEc) | [bo-dau-tieng-viet-va-tao/](bo-dau-tieng-viet-va-tao/) |
 | [Chạy Python theo lịch mỗi sáng: Windows Task Scheduler và Mac](https://youtu.be/jOQT6ZLpL34) | [chay-script-tu-dong-theo-lich/](chay-script-tu-dong-theo-lich/) |
 | [Chuẩn hóa dữ liệu khách hàng bằng Python: họ tên, số điện thoại, địa chỉ](https://youtu.be/Wpkt9wHEUIk) | [chuan-hoa-ho-ten-so-dien/](chuan-hoa-ho-ten-so-dien/) |
