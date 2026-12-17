@@ -45,6 +45,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Tính tuổi nợ công nợ phải thu bằng Python: nhóm 0–30, 31–60, trên 90 ngày ra Excel](https://youtu.be/7KRMjfmv7dE) | [tinh-tuoi-no-cong-no-phai/](tinh-tuoi-no-cong-no-phai/) |
 | [Định dạng Excel bằng Python: tô màu có điều kiện, định dạng số, cố định dòng tiêu đề](https://youtu.be/PwiPTyf0s7s) | [to-mau-co-dieu-kien-dinh/](to-mau-co-dieu-kien-dinh/) |
 | [Lập bảng kê hóa đơn đầu vào từ nhiều file XML hóa đơn điện tử bằng Python](https://youtu.be/WNsrVYKCjYs) | [tong-hop-bang-ke-hoa-don/](tong-hop-bang-ke-hoa-don/) |
+| [Quy trình làm việc với AI viết code: từ yêu cầu bằng lời đến script chạy đúng](https://youtu.be/_468DK17A1w) | [tu-yeu-cau-bang-loi-den/](tu-yeu-cau-bang-loi-den/) |
 | [Viết hàm Python dùng lại nhiều lần: gom code xử lý Excel thành công cụ riêng](https://youtu.be/yjdnIy3FZJs) | [viet-ham-dung-lai-nhieu-lan/](viet-ham-dung-lai-nhieu-lan/) |
 | [Xếp lịch ca làm việc xoay vòng công bằng cả tháng bằng Python, xuất Excel](https://youtu.be/I5mkLb6pnCE) | [xep-lich-truc-lich-ca-xoay/](xep-lich-truc-lich-ca-xoay/) |
 | [Xóa dữ liệu trùng Excel: khác hoa thường, khác dấu cách, gần giống (Python)](https://youtu.be/-aYWO1FIWMA) | [xoa-dong-trung-lap-trong-excel/](xoa-dong-trung-lap-trong-excel/) |
