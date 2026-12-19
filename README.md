@@ -47,6 +47,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Tạo phiếu lương PDF cho từng nhân viên bằng Python, mỗi file một mật khẩu](https://youtu.be/gEPiddH-me4) | [tao-phieu-luong-pdf-cho-tung/](tao-phieu-luong-pdf-cho-tung/) |
 | [Báo cáo doanh thu theo tháng: theo dõi theo ngày, tuần và so cùng kỳ bằng Python](https://youtu.be/2XZeihsvwGc) | [theo-doi-doanh-thu-theo-ngay/](theo-doi-doanh-thu-theo-ngay/) |
 | [Quản lý ngày phép Excel bằng Python: tự tính phép năm còn lại cho từng nhân viên](https://youtu.be/ekccw94pmaY) | [theo-doi-ngay-phep-nam-con/](theo-doi-ngay-phep-nam-con/) |
+| [Danh sách sinh nhật nhân viên theo tháng từ Excel, tạo thiệp hàng loạt bằng Python](https://youtu.be/i-O-i0N_gac) | [thong-ke-sinh-nhat-nhan-vien/](thong-ke-sinh-nhat-nhan-vien/) |
 | [Tính công máy chấm công bằng Python: đi muộn, quên chấm, tăng ca ra Excel](https://youtu.be/Mw7RQES5HW8) | [tinh-cong-tu-may-cham-cong/](tinh-cong-tu-may-cham-cong/) |
 | [Tính giá bán từ giá vốn bằng Python: đủ biên lợi nhuận sau phí sàn](https://youtu.be/omqK1a2JNs4) | [tinh-gia-ban-tu-gia-von/](tinh-gia-ban-tu-gia-von/) |
 | [Tính hoa hồng bậc thang cho cộng tác viên bằng Python, xuất ra Excel](https://youtu.be/nYI2ZIXCI1U) | [tinh-hoa-hong-cho-cong-tac/](tinh-hoa-hong-cho-cong-tac/) |
