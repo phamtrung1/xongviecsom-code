@@ -50,6 +50,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Danh sách sinh nhật nhân viên theo tháng từ Excel, tạo thiệp hàng loạt bằng Python](https://youtu.be/i-O-i0N_gac) | [thong-ke-sinh-nhat-nhan-vien/](thong-ke-sinh-nhat-nhan-vien/) |
 | [Tính công máy chấm công bằng Python: đi muộn, quên chấm, tăng ca ra Excel](https://youtu.be/Mw7RQES5HW8) | [tinh-cong-tu-may-cham-cong/](tinh-cong-tu-may-cham-cong/) |
 | [Tính giá bán từ giá vốn bằng Python: đủ biên lợi nhuận sau phí sàn](https://youtu.be/omqK1a2JNs4) | [tinh-gia-ban-tu-gia-von/](tinh-gia-ban-tu-gia-von/) |
+| [Tính giờ làm thêm theo tuần, tháng bằng Python: tự cảnh báo ai vượt mức](https://youtu.be/h07vIPkg9pU) | [tinh-gio-lam-them-theo-tuan/](tinh-gio-lam-them-theo-tuan/) |
 | [Tính hoa hồng bậc thang cho cộng tác viên bằng Python, xuất ra Excel](https://youtu.be/nYI2ZIXCI1U) | [tinh-hoa-hong-cho-cong-tac/](tinh-hoa-hong-cho-cong-tac/) |
 | [Tính tuổi nợ công nợ phải thu bằng Python: nhóm 0–30, 31–60, trên 90 ngày ra Excel](https://youtu.be/7KRMjfmv7dE) | [tinh-tuoi-no-cong-no-phai/](tinh-tuoi-no-cong-no-phai/) |
 | [Định dạng Excel bằng Python: tô màu có điều kiện, định dạng số, cố định dòng tiêu đề](https://youtu.be/PwiPTyf0s7s) | [to-mau-co-dieu-kien-dinh/](to-mau-co-dieu-kien-dinh/) |
