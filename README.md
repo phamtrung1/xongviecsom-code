@@ -62,5 +62,6 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Xếp lịch ca làm việc xoay vòng công bằng cả tháng bằng Python, xuất Excel](https://youtu.be/I5mkLb6pnCE) | [xep-lich-truc-lich-ca-xoay/](xep-lich-truc-lich-ca-xoay/) |
 | [Xóa dữ liệu trùng Excel: khác hoa thường, khác dấu cách, gần giống (Python)](https://youtu.be/-aYWO1FIWMA) | [xoa-dong-trung-lap-trong-excel/](xoa-dong-trung-lap-trong-excel/) |
 | [Đọc lỗi Python cho người mới: hiểu Traceback, 10 lỗi hay gặp và try except](https://youtu.be/Hk1V8uyQHX8) | [xu-ly-loi-trong-script-doc/](xu-ly-loi-trong-script-doc/) |
+| [Báo cáo HTML từ Excel: gửi sếp xem trên điện thoại bằng Python, 1 file duy nhất](https://youtu.be/8naJTdiVVPk) | [xuat-bao-cao-html-gui-sep/](xuat-bao-cao-html-gui-sep/) |
 
 Giấy phép: MIT. Dữ liệu mẫu là dữ liệu giả lập.
