@@ -42,6 +42,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Tách file Excel theo điều kiện thành nhiều file bằng Python (pandas)](https://youtu.be/eXWzoxKRhvc) | [tach-1-file-excel-thanh-nhieu/](tach-1-file-excel-thanh-nhieu/) |
 | [Tách họ và tên Excel bằng Python: kể cả tên đệm, tên 4 chữ và họ kép](https://youtu.be/MVPFCTwvRNU) | [tach-ho-ten-dem-ten-trong/](tach-ho-ten-dem-ten-trong/) |
 | [Pivot table Python: tạo bảng tổng hợp bằng pandas, có cộng, đếm, phần trăm](https://youtu.be/HObqz3oXy9k) | [tao-bang-tong-hop-kieu-pivot/](tao-bang-tong-hop-kieu-pivot/) |
+| [Báo cáo Excel tự động mỗi tháng bằng Python: có sẵn biểu đồ, không làm tay](https://youtu.be/mlMLPWq8YCc) | [tao-bao-cao-excel-co-bieu/](tao-bao-cao-excel-co-bieu/) |
 | [Dashboard báo cáo tuần 1 trang bằng Python: từ file Excel ra ảnh PNG gửi nhóm](https://youtu.be/edJJiuQ52XA) | [tao-dashboard-1-trang-tong-hop/](tao-dashboard-1-trang-tong-hop/) |
 | [Trộn thư Word Excel bằng Python: tạo hàng loạt quyết định, thư mời từng file](https://youtu.be/mNX3YPUvtrM) | [tao-hang-loat-quyet-dinh-thu/](tao-hang-loat-quyet-dinh-thu/) |
 | [Tạo phiếu lương PDF cho từng nhân viên bằng Python, mỗi file một mật khẩu](https://youtu.be/gEPiddH-me4) | [tao-phieu-luong-pdf-cho-tung/](tao-phieu-luong-pdf-cho-tung/) |
