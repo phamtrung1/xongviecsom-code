@@ -33,6 +33,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Làm sạch dữ liệu với AI: viết quy tắc, chạy bằng Python, kiểm lại kết quả](https://youtu.be/sn4r-mBYqE4) | [lam-sach-du-lieu-voi-ai/](lam-sach-du-lieu-voi-ai/) |
 | [Làm tròn số tiền Excel: chia tổng cho nhiều dòng, khớp từng đồng bằng Python](https://youtu.be/Tm-1PMgJKkY) | [lam-tron-tien-va-xu-ly/](lam-tron-tien-va-xu-ly/) |
 | [Xử lý ngày tháng Python: thứ trong tuần, ngày làm việc, ngày lễ và hạn chót](https://youtu.be/vgO1J7dEVzs) | [lam-viec-voi-ngay-gio-trong/](lam-viec-voi-ngay-gio-trong/) |
+| [Sổ quỹ tiền mặt Excel: lập bảng tổng hợp thu chi theo tháng bằng Python](https://youtu.be/-uy1YHgewIY) | [lap-bang-tong-hop-thu-chi/](lap-bang-tong-hop-thu-chi/) |
 | [Lập sổ chi tiết công nợ từng khách hàng bằng Python từ danh sách giao dịch](https://youtu.be/ehSnANVM3AM) | [lap-so-chi-tiet-cong-no/](lap-so-chi-tiet-cong-no/) |
 | [Pandas cho người dùng Excel: lọc, sắp xếp, nhóm dữ liệu như Filter và SUMIFS](https://youtu.be/ughOhZbaLhI) | [loc-sap-xep-nhom-du-lieu/](loc-sap-xep-nhom-du-lieu/) |
 | [Lọc hợp đồng sắp hết hạn bằng Python: nhắc hạn và xuất báo cáo Excel cho nhân sự](https://youtu.be/F6fwJ6Fn6h4) | [nhac-han-hop-dong-lao-dong/](nhac-han-hop-dong-lao-dong/) |
