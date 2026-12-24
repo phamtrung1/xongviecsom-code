@@ -41,6 +41,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Phân tích khách hàng RFM bằng Python: ai mua nhiều, ai sắp rời bỏ shop online](https://youtu.be/UYBufBpxAoU) | [phan-nhom-khach-hang-theo-rfm/](phan-nhom-khach-hang-theo-rfm/) |
 | [Phân tích ABC hàng hóa bằng Python: tìm sản phẩm bán chạy, bán chậm, tồn kho](https://youtu.be/y3pT3R4vkbE) | [phan-tich-san-pham-ban-chay/](phan-tich-san-pham-ban-chay/) |
 | [Phát hiện số liệu bất thường trong bảng chi phí Excel bằng Python: chi tăng đột biến](https://youtu.be/2vnukEH3mNU) | [phat-hien-so-lieu-bat-thuong/](phat-hien-so-lieu-bat-thuong/) |
+| [Sắp xếp file tự động bằng Python: dọn thư mục Downloads theo loại file và tháng](https://youtu.be/SasRjc1L5fY) | [sap-xep-thu-muc-downloads-lon/](sap-xep-thu-muc-downloads-lon/) |
 | [So sánh 2 file Excel bằng Python: tìm dòng thêm mới, bị xóa, bị sửa](https://youtu.be/E59s5dEXW6E) | [so-sanh-2-file-excel-tim/](so-sanh-2-file-excel-tim/) |
 | [Ngân sách kế hoạch thực hiện: so sánh theo phòng ban, tô màu vượt chi bằng Python](https://youtu.be/-T0v8dkl-yo) | [so-sanh-ke-hoach-va-thuc/](so-sanh-ke-hoach-va-thuc/) |
 | [Sửa định dạng ngày Excel bị lộn xộn: dd/mm, mm/dd, chữ và số lẫn lộn bằng Python](https://youtu.be/0nCi7LCZTp0) | [sua-ngay-thang-lon-xon-trong/](sua-ngay-thang-lon-xon-trong/) |
