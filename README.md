@@ -28,6 +28,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [VLOOKUP bằng Python: ghép 2 bảng Excel với pandas merge, không lỗi #N/A âm thầm](https://youtu.be/u_1nX08GU84) | [ghep-du-lieu-2-bang-nhu/](ghep-du-lieu-2-bang-nhu/) |
 | [Gộp nhiều file Excel của các chi nhánh thành 1 báo cáo bằng Python (pandas)](https://youtu.be/PJJ-bxri_oA) | [gop-file-excel-bao-cao/](gop-file-excel-bao-cao/) |
 | [Gộp nhiều sheet Excel trong 1 file thành 1 bảng dữ liệu chuẩn bằng Python](https://youtu.be/Rg-Gyzmvnek) | [gop-nhieu-sheet-trong-1-file/](gop-nhieu-sheet-trong-1-file/) |
+| [Gộp file PDF, tách, xoay và trích trang hàng loạt bằng Python (miễn phí)](https://youtu.be/_mgouOi08Vs) | [gop-tach-xoay-va-trich-trang/](gop-tach-xoay-va-trich-trang/) |
 | [In phiếu giao hàng hàng loạt khổ A6 từ file Excel đơn hàng bằng Python](https://youtu.be/swT9Aq2_6eA) | [in-nhan-phieu-giao-hang-hang/](in-nhan-phieu-giao-hang-hang/) |
 | [Kiểm tra tồn quỹ bằng Python: tìm ngày âm quỹ, soát lỗi sổ quỹ tiền mặt](https://youtu.be/q2WM0T_meEw) | [kiem-tra-can-doi-thu-chi/](kiem-tra-can-doi-thu-chi/) |
 | [Kiểm tra code AI viết: 5 lỗi hay gặp và cách tự phát hiện bằng Python](https://youtu.be/LE8uZ4yXp-w) | [kiem-tra-code-do-ai-viet/](kiem-tra-code-do-ai-viet/) |
