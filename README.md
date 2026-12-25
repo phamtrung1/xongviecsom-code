@@ -71,6 +71,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Định dạng Excel bằng Python: tô màu có điều kiện, định dạng số, cố định dòng tiêu đề](https://youtu.be/PwiPTyf0s7s) | [to-mau-co-dieu-kien-dinh/](to-mau-co-dieu-kien-dinh/) |
 | [Lập bảng kê hóa đơn đầu vào từ nhiều file XML hóa đơn điện tử bằng Python](https://youtu.be/WNsrVYKCjYs) | [tong-hop-bang-ke-hoa-don/](tong-hop-bang-ke-hoa-don/) |
 | [Tổng hợp công tác phí từ nhiều phiếu thành bảng thanh toán bằng Python](https://youtu.be/8uNQobJakhs) | [tong-hop-chi-phi-cong-tac/](tong-hop-chi-phi-cong-tac/) |
+| [Báo cáo đơn hàng Shopee bằng Python: gộp file xuất, tính lãi lỗ ra Excel](https://youtu.be/rWz7a_wsVcM) | [tong-hop-don-hang-tu-file/](tong-hop-don-hang-tu-file/) |
 | [Tổng hợp khảo sát Google Form bằng Python: CSV ra báo cáo Excel có biểu đồ](https://youtu.be/mMPUoNlFHnk) | [tong-hop-phieu-khao-sat-noi/](tong-hop-phieu-khao-sat-noi/) |
 | [Quy trình làm việc với AI viết code: từ yêu cầu bằng lời đến script chạy đúng](https://youtu.be/_468DK17A1w) | [tu-yeu-cau-bang-loi-den/](tu-yeu-cau-bang-loi-den/) |
 | [Viết hàm Python dùng lại nhiều lần: gom code xử lý Excel thành công cụ riêng](https://youtu.be/yjdnIy3FZJs) | [viet-ham-dung-lai-nhieu-lan/](viet-ham-dung-lai-nhieu-lan/) |
