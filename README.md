@@ -50,6 +50,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Ngân sách kế hoạch thực hiện: so sánh theo phòng ban, tô màu vượt chi bằng Python](https://youtu.be/-T0v8dkl-yo) | [so-sanh-ke-hoach-va-thuc/](so-sanh-ke-hoach-va-thuc/) |
 | [Sửa định dạng ngày Excel bị lộn xộn: dd/mm, mm/dd, chữ và số lẫn lộn bằng Python](https://youtu.be/0nCi7LCZTp0) | [sua-ngay-thang-lon-xon-trong/](sua-ngay-thang-lon-xon-trong/) |
 | [Tách file Excel theo điều kiện thành nhiều file bằng Python (pandas)](https://youtu.be/eXWzoxKRhvc) | [tach-1-file-excel-thanh-nhieu/](tach-1-file-excel-thanh-nhieu/) |
+| [Tách dữ liệu trong 1 ô Excel thành nhiều dòng bằng Python: mỗi mã hàng 1 dòng](https://youtu.be/YSvSv0T0X3Y) | [tach-1-o-chua-nhieu-gia/](tach-1-o-chua-nhieu-gia/) |
 | [Tách họ và tên Excel bằng Python: kể cả tên đệm, tên 4 chữ và họ kép](https://youtu.be/MVPFCTwvRNU) | [tach-ho-ten-dem-ten-trong/](tach-ho-ten-dem-ten-trong/) |
 | [Pivot table Python: tạo bảng tổng hợp bằng pandas, có cộng, đếm, phần trăm](https://youtu.be/HObqz3oXy9k) | [tao-bang-tong-hop-kieu-pivot/](tao-bang-tong-hop-kieu-pivot/) |
 | [Báo cáo Excel tự động mỗi tháng bằng Python: có sẵn biểu đồ, không làm tay](https://youtu.be/mlMLPWq8YCc) | [tao-bao-cao-excel-co-bieu/](tao-bao-cao-excel-co-bieu/) |
