@@ -1,0 +1,13 @@
+{
+ "ma_kh": ["ma kh", "ma khach hang", "ma so kh", "customer id"],
+ "ten_kh": ["ten khach hang", "ten kh", "ten khach", "ho va ten",
+            "khach hang", "customer name"],
+ "sdt": ["sdt", "so dien thoai", "dien thoai", "so dt", "sdt kh",
+         "di dong", "dt ban", "phone", "phone number", "mobile"],
+ "email": ["email", "e mail", "mail", "thu dien tu", "dia chi email"],
+ "tinh": ["tinh thanh", "tinh", "tinh tp", "province"],
+ "so_tien_no": ["so tien no", "cong no", "du no", "no con lai",
+                "so tien phai thu", "amount due"],
+ "han_tt": ["han thanh toan", "han tt", "ngay den han", "due date"],
+ "bo_qua": ["stt", "ghi chu"]
+}
