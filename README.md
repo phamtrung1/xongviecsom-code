@@ -41,6 +41,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Lập sổ chi tiết công nợ từng khách hàng bằng Python từ danh sách giao dịch](https://youtu.be/ehSnANVM3AM) | [lap-so-chi-tiet-cong-no/](lap-so-chi-tiet-cong-no/) |
 | [Pandas cho người dùng Excel: lọc, sắp xếp, nhóm dữ liệu như Filter và SUMIFS](https://youtu.be/ughOhZbaLhI) | [loc-sap-xep-nhom-du-lieu/](loc-sap-xep-nhom-du-lieu/) |
 | [Lọc hợp đồng sắp hết hạn bằng Python: nhắc hạn và xuất báo cáo Excel cho nhân sự](https://youtu.be/F6fwJ6Fn6h4) | [nhac-han-hop-dong-lao-dong/](nhac-han-hop-dong-lao-dong/) |
+| [Chuyển công thức Excel sang Python: nhờ AI đổi VLOOKUP, SUMIF, COUNTIF sang pandas](https://youtu.be/gouLjV2JkeA) | [nho-ai-doi-cong-thuc-vlookup/](nho-ai-doi-cong-thuc-vlookup/) |
 | [Bảng phân bổ chi phí trả trước tự động bằng Python và Excel, khớp từng đồng](https://youtu.be/lM2oU6flRd0) | [phan-bo-chi-phi-tra-truoc/](phan-bo-chi-phi-tra-truoc/) |
 | [Phân tích khách hàng RFM bằng Python: ai mua nhiều, ai sắp rời bỏ shop online](https://youtu.be/UYBufBpxAoU) | [phan-nhom-khach-hang-theo-rfm/](phan-nhom-khach-hang-theo-rfm/) |
 | [Phân tích ABC hàng hóa bằng Python: tìm sản phẩm bán chạy, bán chậm, tồn kho](https://youtu.be/y3pT3R4vkbE) | [phan-tich-san-pham-ban-chay/](phan-tich-san-pham-ban-chay/) |
