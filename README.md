@@ -59,6 +59,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Tạo báo giá tự động bằng Python: từ bảng giá Excel ra file PDF đẹp](https://youtu.be/YSgyYpkA0ZA) | [tao-bao-gia-pdf-dep-tu/](tao-bao-gia-pdf-dep-tu/) |
 | [Dashboard báo cáo tuần 1 trang bằng Python: từ file Excel ra ảnh PNG gửi nhóm](https://youtu.be/edJJiuQ52XA) | [tao-dashboard-1-trang-tong-hop/](tao-dashboard-1-trang-tong-hop/) |
 | [Tạo dữ liệu mẫu Excel để thử code: nhờ AI viết script mà không lộ dữ liệu thật](https://youtu.be/oyr9OWTfKF4) | [tao-du-lieu-mau-gia-de/](tao-du-lieu-mau-gia-de/) |
+| [Tạo PowerPoint tự động từ Excel bằng Python: báo cáo tuần có biểu đồ và bảng](https://youtu.be/_KUUmAezkEU) | [tao-file-powerpoint-bao-cao-tuan/](tao-file-powerpoint-bao-cao-tuan/) |
 | [Trộn thư Word Excel bằng Python: tạo hàng loạt quyết định, thư mời từng file](https://youtu.be/mNX3YPUvtrM) | [tao-hang-loat-quyet-dinh-thu/](tao-hang-loat-quyet-dinh-thu/) |
 | [Tạo phiếu lương PDF cho từng nhân viên bằng Python, mỗi file một mật khẩu](https://youtu.be/gEPiddH-me4) | [tao-phieu-luong-pdf-cho-tung/](tao-phieu-luong-pdf-cho-tung/) |
 | [Tạo thẻ nhân viên hàng loạt bằng Python: ảnh, mã QR, họ tên tiếng Việt từ Excel](https://youtu.be/O-1EXAhpL4M) | [tao-the-nhan-vien-hang-loat/](tao-the-nhan-vien-hang-loat/) |
