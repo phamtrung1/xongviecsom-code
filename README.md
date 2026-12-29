@@ -81,6 +81,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Báo cáo đơn hàng Shopee bằng Python: gộp file xuất, tính lãi lỗ ra Excel](https://youtu.be/rWz7a_wsVcM) | [tong-hop-don-hang-tu-file/](tong-hop-don-hang-tu-file/) |
 | [Tổng hợp khảo sát Google Form bằng Python: CSV ra báo cáo Excel có biểu đồ](https://youtu.be/mMPUoNlFHnk) | [tong-hop-phieu-khao-sat-noi/](tong-hop-phieu-khao-sat-noi/) |
 | [Quy trình làm việc với AI viết code: từ yêu cầu bằng lời đến script chạy đúng](https://youtu.be/_468DK17A1w) | [tu-yeu-cau-bang-loi-den/](tu-yeu-cau-bang-loi-den/) |
+| [Biểu đồ waterfall doanh thu: giải thích tăng giảm so với tháng trước bằng Python](https://youtu.be/4J5hzg3EzPc) | [ve-bieu-do-thac-nuoc-giai/](ve-bieu-do-thac-nuoc-giai/) |
 | [Viết hàm Python dùng lại nhiều lần: gom code xử lý Excel thành công cụ riêng](https://youtu.be/yjdnIy3FZJs) | [viet-ham-dung-lai-nhieu-lan/](viet-ham-dung-lai-nhieu-lan/) |
 | [Xếp lịch ca làm việc xoay vòng công bằng cả tháng bằng Python, xuất Excel](https://youtu.be/I5mkLb6pnCE) | [xep-lich-truc-lich-ca-xoay/](xep-lich-truc-lich-ca-xoay/) |
 | [Xóa dữ liệu trùng Excel: khác hoa thường, khác dấu cách, gần giống (Python)](https://youtu.be/-aYWO1FIWMA) | [xoa-dong-trung-lap-trong-excel/](xoa-dong-trung-lap-trong-excel/) |
