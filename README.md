@@ -67,6 +67,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Báo cáo doanh thu theo tháng: theo dõi theo ngày, tuần và so cùng kỳ bằng Python](https://youtu.be/2XZeihsvwGc) | [theo-doi-doanh-thu-theo-ngay/](theo-doi-doanh-thu-theo-ngay/) |
 | [Quản lý ngày phép Excel bằng Python: tự tính phép năm còn lại cho từng nhân viên](https://youtu.be/ekccw94pmaY) | [theo-doi-ngay-phep-nam-con/](theo-doi-ngay-phep-nam-con/) |
 | [Danh sách sinh nhật nhân viên theo tháng từ Excel, tạo thiệp hàng loạt bằng Python](https://youtu.be/i-O-i0N_gac) | [thong-ke-sinh-nhat-nhan-vien/](thong-ke-sinh-nhat-nhan-vien/) |
+| [Tìm từ khóa trong nhiều file Word PDF Excel bằng Python, xuất danh sách file](https://youtu.be/0WFrTdvNriM) | [tim-mot-tu-khoa-trong-hang/](tim-mot-tu-khoa-trong-hang/) |
 | [Tìm file trùng lặp trên máy tính bằng Python: so sánh nội dung, xóa an toàn](https://youtu.be/wYsZHd4dBeE) | [tim-va-xoa-file-trung-lap/](tim-va-xoa-file-trung-lap/) |
 | [Tính công máy chấm công bằng Python: đi muộn, quên chấm, tăng ca ra Excel](https://youtu.be/Mw7RQES5HW8) | [tinh-cong-tu-may-cham-cong/](tinh-cong-tu-may-cham-cong/) |
 | [Tính giá bán từ giá vốn bằng Python: đủ biên lợi nhuận sau phí sàn](https://youtu.be/omqK1a2JNs4) | [tinh-gia-ban-tu-gia-von/](tinh-gia-ban-tu-gia-von/) |
