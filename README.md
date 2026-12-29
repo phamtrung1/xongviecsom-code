@@ -26,6 +26,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [AI giải thích công thức Excel phức tạp, viết lại dễ hiểu và kiểm tra từng dòng](https://youtu.be/TnfXcLvu0Xw) | [dung-ai-giai-thich-cong-thuc/](dung-ai-giai-thich-cong-thuc/) |
 | [Dùng AI viết code Excel bằng Python: cách ra đề để code chạy đúng ngay](https://youtu.be/HhKFWSVINy4) | [dung-ai-viet-code-python-xu/](dung-ai-viet-code-python-xu/) |
 | [VLOOKUP bằng Python: ghép 2 bảng Excel với pandas merge, không lỗi #N/A âm thầm](https://youtu.be/u_1nX08GU84) | [ghep-du-lieu-2-bang-nhu/](ghep-du-lieu-2-bang-nhu/) |
+| [Gộp ảnh thành file PDF bằng Python: ảnh chụp, ảnh scan theo từng thư mục hồ sơ](https://youtu.be/OUUHKHy9rUw) | [gop-anh-chup-anh-scan-thanh/](gop-anh-chup-anh-scan-thanh/) |
 | [Gộp nhiều file Excel của các chi nhánh thành 1 báo cáo bằng Python (pandas)](https://youtu.be/PJJ-bxri_oA) | [gop-file-excel-bao-cao/](gop-file-excel-bao-cao/) |
 | [Gộp file Excel khác tên cột bằng Python: tự khớp SĐT, Số điện thoại, Phone](https://youtu.be/f0Za336ych4) | [gop-nhieu-file-excel-khac-ten/](gop-nhieu-file-excel-khac-ten/) |
 | [Gộp nhiều sheet Excel trong 1 file thành 1 bảng dữ liệu chuẩn bằng Python](https://youtu.be/Rg-Gyzmvnek) | [gop-nhieu-sheet-trong-1-file/](gop-nhieu-sheet-trong-1-file/) |
