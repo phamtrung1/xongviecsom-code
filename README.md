@@ -90,5 +90,6 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Xóa khoảng trắng thừa trong Excel hàng loạt bằng Python: ký tự ẩn, xuống dòng](https://youtu.be/FJXWNM0-lPg) | [xoa-khoang-trang-thua-ky-tu/](xoa-khoang-trang-thua-ky-tu/) |
 | [Đọc lỗi Python cho người mới: hiểu Traceback, 10 lỗi hay gặp và try except](https://youtu.be/Hk1V8uyQHX8) | [xu-ly-loi-trong-script-doc/](xu-ly-loi-trong-script-doc/) |
 | [Báo cáo HTML từ Excel: gửi sếp xem trên điện thoại bằng Python, 1 file duy nhất](https://youtu.be/8naJTdiVVPk) | [xuat-bao-cao-html-gui-sep/](xuat-bao-cao-html-gui-sep/) |
+| [Xuất báo cáo PDF từ Excel bằng Python: nhiều trang, có biểu đồ và bảng](https://youtu.be/p13yJ2-adPk) | [xuat-bao-cao-pdf-nhieu-trang/](xuat-bao-cao-pdf-nhieu-trang/) |
 
 Giấy phép: MIT. Dữ liệu mẫu là dữ liệu giả lập.
