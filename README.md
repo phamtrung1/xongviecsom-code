@@ -41,6 +41,7 @@ Mỗi thư mục là code **đã chạy thật** trong một video của kênh Y
 | [Lập kế hoạch nhập hàng cho shop online bằng Python: khi nào đặt, đặt bao nhiêu](https://youtu.be/pBawa_KL9WU) | [lap-ke-hoach-nhap-hang-dua/](lap-ke-hoach-nhap-hang-dua/) |
 | [Lập sổ chi tiết công nợ từng khách hàng bằng Python từ danh sách giao dịch](https://youtu.be/ehSnANVM3AM) | [lap-so-chi-tiet-cong-no/](lap-so-chi-tiet-cong-no/) |
 | [Pandas cho người dùng Excel: lọc, sắp xếp, nhóm dữ liệu như Filter và SUMIFS](https://youtu.be/ughOhZbaLhI) | [loc-sap-xep-nhom-du-lieu/](loc-sap-xep-nhom-du-lieu/) |
+| [Nén file hàng loạt bằng Python: đóng gói hồ sơ từng khách hàng thành file ZIP](https://youtu.be/S-nuykqxLc4) | [nen-va-dong-goi-ho-so/](nen-va-dong-goi-ho-so/) |
 | [Lọc hợp đồng sắp hết hạn bằng Python: nhắc hạn và xuất báo cáo Excel cho nhân sự](https://youtu.be/F6fwJ6Fn6h4) | [nhac-han-hop-dong-lao-dong/](nhac-han-hop-dong-lao-dong/) |
 | [Chuyển công thức Excel sang Python: nhờ AI đổi VLOOKUP, SUMIF, COUNTIF sang pandas](https://youtu.be/gouLjV2JkeA) | [nho-ai-doi-cong-thuc-vlookup/](nho-ai-doi-cong-thuc-vlookup/) |
 | [Bảng phân bổ chi phí trả trước tự động bằng Python và Excel, khớp từng đồng](https://youtu.be/lM2oU6flRd0) | [phan-bo-chi-phi-tra-truoc/](phan-bo-chi-phi-tra-truoc/) |
